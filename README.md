@@ -215,4 +215,4 @@ gcc Lab0/00_hello.c -o hello
 gcc Lab0/04_koren.c -o koren -lm
 ./koren
 ```
-!(c0573bf84260517e03746ccc5148b733.jpg)
+![](c0573bf84260517e03746ccc5148b733.jpg)
