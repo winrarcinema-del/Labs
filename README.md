@@ -99,4 +99,4 @@ Labs/
     └── img/
 ```
 
-![](c0573bf84260517e03746ccc5148b733.jpg)
+![](imgPrev.jpg)
