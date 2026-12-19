@@ -47,12 +47,18 @@
                                       ветки, сравнение изменений,
                                       восстановление файлов и слияние
                                       веток
+
+  `Lab10`                             Командный проект по алгоритмам
+                                      сортировки на C (`sort_1`, `sort_2`,
+                                      `sort_3`), замер времени работы,
+                                      формирование отчётов и сборка через
+                                      `Makefile`
                                       
   -----------------------------------------------------------------------
 
 ## Структура
 
-``` text
+```text
 Labs/
 ├── Lab0/
 │   ├── 00_hello.c
@@ -86,15 +92,32 @@ Labs/
 │   └── task3.c
 ├── Lab8/
 │   └── snake.c
-└── lab9_git/
-    ├── README.md
-    ├── mergesort.py
-    ├── sort.c
-    ├── greeting.txt
-    ├── file.txt
-    ├── file1.txt
-    ├── file2.txt
-    └── img/
+├── lab9_git/
+│   ├── README.md
+│   ├── mergesort.py
+│   ├── sort.c
+│   ├── greeting.txt
+│   ├── file.txt
+│   ├── file1.txt
+│   ├── file2.txt
+│   └── img/
+└── Lab10/
+    ├── .gitignore
+    ├── Makefile
+    ├── common.h
+    ├── data.c
+    ├── data.h
+    ├── data.txt
+    ├── main.c
+    ├── report.c
+    ├── report.h
+    ├── report.txt
+    ├── sort_1.c
+    ├── sort_1.h
+    ├── sort_2.c
+    ├── sort_2.h
+    ├── sort_3.c
+    └── sort_3.h
 ```
 
 ![](imgPrev.jpg)
